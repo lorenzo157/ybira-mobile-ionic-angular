@@ -1,0 +1,7 @@
+{
+  "name": "yvira",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
